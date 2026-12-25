@@ -2,6 +2,20 @@
 
 Offline-first Android Point-of-Sale application built with Kotlin, Jetpack Compose, Room, Hilt, and WorkManager, implementing Parts A–E (plus Part F pure-Kotlin domain modules) of [specs.md](specs.md) under Clean Architecture + Strict MVI.
 
+## Demo Video & Debug APK
+
+### Video Walkthrough
+
+<video src="Video_Guide.mp4" controls width="100%">
+  Your viewer does not support embedded video. Watch or download <a href="Video_Guide.mp4">Video_Guide.mp4</a> directly.
+</video>
+
+- **Direct video link:** [Stream / Watch Video_Guide.mp4](Video_Guide.mp4)
+
+### Download APK
+
+- **Android Debug APK:** [Download CafPos-debug.apk](CafPos-debug.apk) (`minSdk 24`, install directly on an Android device or emulator)
+
 ## Setup & Commands
 
 - **Requirements:** Android Studio / JDK 17+ (Gradle 9.6.0 wrapper included), Android SDK `compileSdk 37`, `minSdk 24`.
