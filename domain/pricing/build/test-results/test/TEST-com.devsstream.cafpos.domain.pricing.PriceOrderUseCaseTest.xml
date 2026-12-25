@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.devsstream.cafpos.domain.pricing.PriceOrderUseCaseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T16:13:50.893Z" hostname="dutchmans-MacBook-Pro-5.local" time="0.042">
+  <properties/>
+  <testcase name="TC-06 Order X x2, Croissant x2, Brownie x2 at 20 Nov 15_30 with DEVS10" classname="com.devsstream.cafpos.domain.pricing.PriceOrderUseCaseTest" time="0.037"/>
+  <testcase name="TC-05 Unit prices of X, Y, Z are exact" classname="com.devsstream.cafpos.domain.pricing.PriceOrderUseCaseTest" time="0.001"/>
+  <testcase name="TC-08 Same order on 1 Dec 2026 at 15_30 with DEVS10 rejects expired coupon and uses T1" classname="com.devsstream.cafpos.domain.pricing.PriceOrderUseCaseTest" time="0.0"/>
+  <testcase name="TC-07 Same order at 17_00_00 has no happy hour and C1 capped at 120" classname="com.devsstream.cafpos.domain.pricing.PriceOrderUseCaseTest" time="0.001"/>
+  <system-out><![CDATA[Q6 -> P1=120.00, P2=82.00, Subtotal=1,278.00, Discount=COUPON_C1 120.00, VAT=57.90, Exact=1,215.90, Payable=1,216
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

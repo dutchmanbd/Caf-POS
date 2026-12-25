@@ -24,3 +24,22 @@ dependencyResolutionManagement {
 
 rootProject.name = "Café POS"
 include(":app")
+
+include(":core:model")
+include(":core:database")
+include(":core:network")
+include(":core:common")
+
+include(":domain:validation")
+include(":domain:pricing")
+include(":domain:payment")
+include(":domain:orders")
+include(":domain:sales")
+
+include(":data:repository")
+include(":data:sync")
+
+include(":feature:catalog")
+include(":feature:order")
+include(":feature:payment")
+include(":feature:sales")

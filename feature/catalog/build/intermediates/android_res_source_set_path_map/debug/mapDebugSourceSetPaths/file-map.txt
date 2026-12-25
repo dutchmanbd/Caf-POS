@@ -1,0 +1,9 @@
+com.devsstream.cafpos.feature.catalog-pngs-0 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/build/generated/res/pngs/debug
+com.devsstream.cafpos.feature.catalog-updated_navigation_xml-1 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/build/generated/updated_navigation_xml/debug
+com.devsstream.cafpos.feature.catalog-mergeDebugResources-2 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.devsstream.cafpos.feature.catalog-mergeDebugResources-3 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.devsstream.cafpos.feature.catalog-debug-4 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/build/intermediates/merged_res/debug/mergeDebugResources
+com.devsstream.cafpos.feature.catalog-debug-5 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/build/intermediates/packaged_res/debug/packageDebugResources
+com.devsstream.cafpos.feature.catalog-debug-6 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/src/debug/res
+com.devsstream.cafpos.feature.catalog-main-7 /Users/dutchman/AndroidStudioProjects/CafPOS/feature/catalog/src/main/res
+gradleHome-0 /Users/dutchman/.gradle

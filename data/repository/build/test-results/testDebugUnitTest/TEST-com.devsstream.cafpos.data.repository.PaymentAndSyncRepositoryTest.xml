@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T16:14:22.093Z" hostname="dutchmans-MacBook-Pro-5.local" time="21.804">
+  <properties/>
+  <testcase name="TC-12 Card amount 1077 loses callback, queries status after 15s, approves with attempts == 1" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="15.172"/>
+  <testcase name="TC-09 TC-06 when phone clock says 19 Nov 09_00 still uses server time 20 Nov 15_30" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="0.03"/>
+  <testcase name="TC-10 Split payment payable 1094 with card 600 approved and cash tendered 500 gives change 6" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="2.023"/>
+  <testcase name="TC-16 Upload fails 5 times marks order FAILED, visible, Retry works, no local data lost" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="0.009"/>
+  <testcase name="TC-14 Three offline sales saved immediately as unsynced then synced in creation order" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="0.006"/>
+  <testcase name="TC-11 Card amount 1013 is declined with INSUFFICIENT_FUNDS and order not marked paid" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="1.015"/>
+  <testcase name="TC-15 Server saved order but app killed before response - retry gets duplicate true and 1 server order" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="0.008"/>
+  <testcase name="TC-18 Sales summary for 20 Nov with Appendix B loaded matches Q1-Q3" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="0.022"/>
+  <testcase name="TC-13 Card amount 1055 fires two callbacks but records exactly one payment and one order" classname="com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest" time="3.51"/>
+  <system-out><![CDATA[=== Appendix B (20 Nov 2026) Engine Output ===
+seed-O1: raw=330.00, P1=0.00, P2=0.00, sub=330.00, disc=NONE(0.00), discSub=330.00, VAT=16.50, exact=346.50, payable=347
+seed-O2: raw=1,020.00, P1=120.00, P2=66.00, sub=834.00, disc=NONE(0.00), discSub=834.00, VAT=41.70, exact=875.70, payable=876
+seed-O3: raw=1,090.00, P1=0.00, P2=45.00, sub=1,045.00, disc=COUPON_C1(104.50), discSub=940.50, VAT=47.03, exact=987.53, payable=988
+seed-O4: raw=1,355.00, P1=120.00, P2=0.00, sub=1,235.00, disc=THRESHOLD_T1(80.00), discSub=1,155.00, VAT=57.75, exact=1,212.75, payable=1,213
+seed-O5: raw=550.00, P1=0.00, P2=0.00, sub=550.00, disc=COUPON_C1(55.00), discSub=495.00, VAT=24.75, exact=519.75, payable=520
+seed-O6: raw=1,260.00, P1=300.00, P2=36.00, sub=924.00, disc=NONE(0.00), discSub=924.00, VAT=46.20, exact=970.20, payable=970
+SUMMARY -> orders=6, totalPayable=4,914, cash=2,325, card=2,589, topItem=Croissant (9), unsynced=0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

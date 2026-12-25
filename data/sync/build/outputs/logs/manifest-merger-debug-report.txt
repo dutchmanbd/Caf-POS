@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml:2:13-83
+INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml:2:13-83
+	package
+		INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml
+	xmlns:android
+		ADDED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml:2:23-81
+uses-sdk
+INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml reason: use-sdk injection requested
+INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml
+INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml
+	android:targetSdkVersion
+		INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml
+	android:minSdkVersion
+		INJECTED from /Users/dutchman/AndroidStudioProjects/CafPOS/data/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10080168521221445134.xml

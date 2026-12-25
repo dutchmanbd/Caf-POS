@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.devsstream.cafpos.feature.sales.SummaryViewModel

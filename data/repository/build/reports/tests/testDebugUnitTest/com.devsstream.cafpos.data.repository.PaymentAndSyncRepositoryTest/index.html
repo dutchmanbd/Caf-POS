@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<div class="breadcrumbs">
+<a class="breadcrumb" href="../index.html">all</a> &gt; 
+<span class="breadcrumb">com.devsstream.cafpos.data.repository.PaymentAndSyncRepositoryTest</span>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="successGroup" href="#">Gradle Test Run :data:repository:testDebugUnitTest</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Gradle Test Run :data:repository:testDebugUnitTest</h2>
+<h1>PaymentAndSyncRepositoryTest</h1>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a class="" href="#">summary</a>
+</li>
+</ul>
+<div class="tab">
+<h2>summary</h2>
+<div>
+<div class="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox">
+<div class="counter">9</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox">
+<div class="counter">0</div>
+<p>skipped</p>
+</div>
+</td>
+<td>
+<div class="infoBox duration">
+<div class="counter">21.804s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<table class="test-results sortable">
+<thead>
+<tr>
+<th>Child</th>
+<th hidden="">Name</th>
+<th data-sort-default="desc">Tests</th>
+<th data-sort-default="desc">Failures</th>
+<th data-sort-default="desc">Skipped</th>
+<th data-sort-default="desc">Duration</th>
+<th>Success rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="success">TC-09 TC-06 when phone clock says 19 Nov 09_00 still uses server time 20 Nov 15_30</td>
+<td class="path" hidden="">TC-09 TC-06 when phone clock says 19 Nov 09_00 still uses server time 20 Nov 15_30</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="30">0.030s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-10 Split payment payable 1094 with card 600 approved and cash tendered 500 gives change 6</td>
+<td class="path" hidden="">TC-10 Split payment payable 1094 with card 600 approved and cash tendered 500 gives change 6</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="2023">2.023s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-11 Card amount 1013 is declined with INSUFFICIENT_FUNDS and order not marked paid</td>
+<td class="path" hidden="">TC-11 Card amount 1013 is declined with INSUFFICIENT_FUNDS and order not marked paid</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="1015">1.015s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-12 Card amount 1077 loses callback, queries status after 15s, approves with attempts == 1</td>
+<td class="path" hidden="">TC-12 Card amount 1077 loses callback, queries status after 15s, approves with attempts == 1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="15172">15.172s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-13 Card amount 1055 fires two callbacks but records exactly one payment and one order</td>
+<td class="path" hidden="">TC-13 Card amount 1055 fires two callbacks but records exactly one payment and one order</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="3510">3.510s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-14 Three offline sales saved immediately as unsynced then synced in creation order</td>
+<td class="path" hidden="">TC-14 Three offline sales saved immediately as unsynced then synced in creation order</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="6">0.006s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-15 Server saved order but app killed before response - retry gets duplicate true and 1 server order</td>
+<td class="path" hidden="">TC-15 Server saved order but app killed before response - retry gets duplicate true and 1 server order</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="8">0.008s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">TC-16 Upload fails 5 times marks order FAILED, visible, Retry works, no local data lost</td>
+<td class="path" hidden="">TC-16 Upload fails 5 times marks order FAILED, visible, Retry works, no local data lost</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="9">0.009s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+<tr>
+<td class="success">
+<a href="TC-18-Sales-summary-for-20-Nov-with-Appendix-B-loaded-matches-Q1-Q3.html">TC-18 Sales summary for 20 Nov with Appendix B loaded matches Q1-Q3</a>
+</td>
+<td class="path" hidden="">TC-18 Sales summary for 20 Nov with Appendix B loaded matches Q1-Q3</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td data-sort-value="22">0.022s</td>
+<td class="success" data-sort-value="100">100%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.6.0</a> at Dec 24, 2026, 10:14:43 PM</p>
+</div>
+</div>
+</body>
+</html>
